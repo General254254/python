@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5fd5c371-f9ad-4b3c-b3fc-20fa75ba0cda" name="Changes" comment="*args and Kwarsg added">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/python.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "General254254"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/General254254/python.git",
+    "accountId": "6e6995fd-5d29-4b47-855f-d0e3c46056e6"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000117912161184" />
+      <entry key="MS500" value="1.170319756997402" />
+      <entry key="S2" value="2.0623019633856225" />
+      <entry key="S5" value="3.8909401889549775" />
+      <entry key="S10" value="6.197837067406131" />
+      <entry key="S30" value="9.419845012770569" />
+      <entry key="S60" value="10.736167625137254" />
+      <entry key="M2" value="13.377815544245193" />
+      <entry key="M5" value="24.406815043587322" />
+      <entry key="M10" value="40.62870836959563" />
+      <entry key="M15" value="52.79002314215922" />
+      <entry key="M30" value="73.3671269260689" />
+      <entry key="H1" value="88.96628894134261" />
+      <entry key="H2" value="98.68574411473978" />
+      <entry key="H4" value="104.12640568215392" />
+      <entry key="D1" value="108.98942456696989" />
+      <entry key="W1" value="109.8548356634854" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.9165818855499956E-123" />
+      <entry key="S5" value="1.1930683112582199E-49" />
+      <entry key="S10" value="3.4540820940710424E-25" />
+      <entry key="S30" value="7.016370362740587E-9" />
+      <entry key="S60" value="8.403741581052986E-5" />
+      <entry key="M2" value="0.010140702190527123" />
+      <entry key="M5" value="0.31710920291083494" />
+      <entry key="M10" value="1.405967984949837" />
+      <entry key="M15" value="2.4405739643793862" />
+      <entry key="M30" value="4.358054748933443" />
+      <entry key="H1" value="5.884664018153017" />
+      <entry key="H2" value="6.85556285575787" />
+      <entry key="H4" value="7.404172318730085" />
+      <entry key="D1" value="7.897239233464501" />
+      <entry key="W1" value="7.985232836295855" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.882810003835285" />
+      <entry key="MS500" value="1.1423661477911886" />
+      <entry key="S2" value="2.050341834707946" />
+      <entry key="S5" value="3.881246505458673" />
+      <entry key="S10" value="6.189425802555967" />
+      <entry key="S30" value="9.415230113772031" />
+      <entry key="S60" value="10.733551476301146" />
+      <entry key="M2" value="13.386103965200656" />
+      <entry key="M5" value="24.72032792456633" />
+      <entry key="M10" value="42.026972581973986" />
+      <entry key="M15" value="55.2214487802087" />
+      <entry key="M30" value="77.71677547080246" />
+      <entry key="H1" value="94.84520035469652" />
+      <entry key="H2" value="105.53793496668764" />
+      <entry key="H4" value="111.5287515942664" />
+      <entry key="D1" value="116.88633833828584" />
+      <entry key="W1" value="117.84002146787496" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NJinyrEBSLkOxeMfiWKaMn2IFy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Python.args_and_kwargs.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.air.settings.mobileControl"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="ShelveChangesManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+    </option>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5fd5c371-f9ad-4b3c-b3fc-20fa75ba0cda" name="Changes" comment="" />
+      <created>1796971743829</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796971743829</updated>
+      <workItem from="1796971745208" duration="2777000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/python$args_and_kwargs.coverage" NAME="args_and_kwargs Coverage Results" MODIFIED="1796973476877" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/functions" />
+  </component>
+</project>
