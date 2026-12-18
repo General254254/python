@@ -16,13 +16,13 @@ operations_dict = {
 }
 
 def calculator():
-    number1 = int(input("Enter first number: "))
+    number1 = float(input("Enter first number: "))
     for operation in operations_dict:
         print(operation)
     continue_flag = True
     while continue_flag:
         op_symbol = input("Enter operation: ")
-        number2 = int(input("Enter second number: "))
+        number2 = float(input("Enter second number: "))
 
         calculator_function = operations_dict[op_symbol]
 
