@@ -1,0 +1,10 @@
+f1 = open("file_1.txt",'r')
+#data = f1.read()
+#print(data)
+f2 = open("file_2.txt",'w')
+f2.write("welcome to MMU")
+
+f1 = open("file_1.txt",'r+')
+print(f1.tell())
+print(f1.read())
+f1.write("welcome to MMU")
